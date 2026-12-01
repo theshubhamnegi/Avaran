@@ -1,0 +1,1 @@
+for local gemma model can use - https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/blob/main/gemma-4-E2B-it.litertlm
